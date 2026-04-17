@@ -9,7 +9,8 @@ import smileIcon from '../assets/smiley_icon.png'
 import { Link } from "react-router";
 import BookCanvas from "../components/BookCanvas";
 import SmallLetter from "../components/SmallLetter";
-import orihime from "../assets/orihime.jpg";
+import orihime from "../assets/gf3.png";
+import music from '../assets/junu_music.mp4'
 
 const Home = () => {
     // ------------------- Hooks 
