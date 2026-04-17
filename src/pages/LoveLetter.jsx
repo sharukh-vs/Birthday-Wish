@@ -2,45 +2,45 @@ import React, { useEffect, useRef, useState } from 'react'
 
 const LoveLetter = () => {
     const lettersData = [
+        // {
+        //     id: 1,
+        //     name: "Junu",
+        //     msg: "Wish you the happiest birthday",
+        // },
+        // {
+        //     id: 2,
+        //     name: "Junu",
+        //     msg: "One picture from you can change my whole day, my whole mood, my whole heartbeat.",
+        // },
+        // {
+        //     id: 3,
+        //     name: "Junu",
+        //     msg: "Even through screens and pixels, your laugh reaches me like sunlight through a window—warm, real, and impossible to forget.",
+        // },
+        // {
+        //     id: 4,
+        //     name: "Junu",
+        //     msg: "Every notification from you feels like a heartbeat whispering, I’m here, and I love you.",
+        // },
+        // {
+        //     id: 5,
+        //     name: "Junu",
+        //     msg: "Our messages might travel through wires, but every word you send lands straight in my heart.",
+        // },
         {
             id: 1,
-            name: "Rexon",
-            msg: "Wish you the happiest birthday",
+            name: "Junu",
+            msg: "​Thank you for being exactly who you are. I am so lucky to walk through life by your side💫.",
         },
         {
             id: 2,
-            name: "Rexon",
-            msg: "One picture from you can change my whole day, my whole mood, my whole heartbeat.",
+            name: "Junu",
+            msg: "​I want you to know how much I truly cherish you. You aren’t just my partner; you are my greatest adventure and my favorite place to be🫂. ​On your birthday, my wish for you is simple: I hope you feel as loved, valued, and extraordinary as you make me feel every single day🥰. I hope this year brings you endless reasons to smile, new dreams to chase, and the same joy you give to everyone around you🖤.",
         },
         {
             id: 3,
-            name: "Rexon",
-            msg: "Even through screens and pixels, your laugh reaches me like sunlight through a window—warm, real, and impossible to forget.",
-        },
-        {
-            id: 4,
-            name: "Rexon",
-            msg: "Every notification from you feels like a heartbeat whispering, I’m here, and I love you.",
-        },
-        {
-            id: 5,
-            name: "Rexon",
-            msg: "Our messages might travel through wires, but every word you send lands straight in my heart.",
-        },
-        {
-            id: 6,
-            name: "Rexon",
-            msg: "Ever since our we met, my heart knew where it wanted to stay— with you, in every soft moment, every smile, every quiet piece of forever.",
-        },
-        {
-            id: 7,
-            name: "Rexon",
-            msg: " but you turned it into a memory my heart refuses to forget. Since then, every moment with you has felt softer, brighter, and filled with a kind of peace only you bring.",
-        },
-        {
-            id: 8,
-            name: "Rexon",
-            msg: "Since our first conversation, you’ve been the quiet spark that changed my world, turning ordinary days into moments that feel beautifully meant to be.",
+            name: "Junu",
+            msg: "My Dearest Chachuuu🥹, Today isn't just another day on the calendar; it's the anniversary of the day the world became a much more beautiful place because you were born🖤. As I sit down to write this, I find myself smiling just thinking about the way you laugh and the incredible warmth you bring into my life😘.",
         },
     ];
     const [openEnvelope, setOpenEnvelope] = useState(false);
@@ -127,7 +127,7 @@ const LoveLetter = () => {
                     <div className="munna envelope-flap text-black relative">
                         <div className='munna absolute left-1/2 top-[20%] -translate-x-1/2 flex items-center justify-center flex-col md:gap-y-2'>
                             <span className='munna font-sriracha md:text-2xl text-lg'>Envelope Of Love</span>
-                            <span className='munna font-dancingScript md:text-3xl text-xl'>Dear Trisha</span>
+                            <span className='munna font-dancingScript md:text-3xl text-xl'>Dear Chachuuu</span>
                         </div>
                     </div>
                     <div className="munna envelope-folds">

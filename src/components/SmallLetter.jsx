@@ -78,7 +78,7 @@ const SmallLetter = () => {
         >
             x
         </div>
-        <p>Yo brocaccho,<br /><br />Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud <br /><br />Rajib</p>
+        <p>Dear Chaachuuu,<br /><br />I know this isn't a lot. You deserve all the love from me this universe could ever afford. If you ask I would bring you the Moon and ask Stars to sing you to sleep. A small cute present from me...With all the love <br /><br />Your Junu</p>
     </div>
 
     {/* --- NEW SVG DIARY PAGE DECORATION --- */}
